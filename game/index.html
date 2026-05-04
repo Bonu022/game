@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ping Pong - 2 Kishi Uchun O'yin</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Ping Pong</h1>
+        <div class="scoreboard">
+            <span id="score1">0</span>
+            <span class="divider">-</span>
+            <span id="score2">0</span>
+        </div>
+        <p class="controls">
+            <span class="player1-ctrl"><b>O'yinchi 1:</b> W (Tepaga), S (Pastga)</span>
+            <span class="player2-ctrl"><b>O'yinchi 2:</b> ⬆️ (Tepaga), ⬇️ (Pastga)</span>
+        </p>
+        <canvas id="gameCanvas" width="800" height="400"></canvas>
+        <div class="start-msg" id="startMsg">Boshlash uchun Space tugmasini bosing</div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

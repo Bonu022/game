@@ -1,0 +1,92 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #0d0d1a;
+    color: #fff;
+    font-family: 'Orbitron', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.game-container {
+    text-align: center;
+    position: relative;
+}
+
+h1 {
+    margin-top: 0;
+    margin-bottom: 5px;
+    font-size: 3rem;
+    color: #0ff;
+    text-shadow: 0 0 10px #0ff, 0 0 20px #0ff, 0 0 40px #0ff;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+}
+
+.scoreboard {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+#score1 {
+    color: #f0f;
+    text-shadow: 0 0 10px #f0f;
+}
+
+#score2 {
+    color: #0ff;
+    text-shadow: 0 0 10px #0ff;
+}
+
+.divider {
+    color: #fff;
+}
+
+.controls {
+    font-size: 14px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    color: #aaa;
+}
+
+.player1-ctrl {
+    color: #f0f;
+}
+
+.player2-ctrl {
+    color: #0ff;
+}
+
+canvas {
+    background-color: #111;
+    border: 2px solid #fff;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.2), inset 0 0 20px rgba(255, 255, 255, 0.1);
+}
+
+.start-msg {
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 1.5rem;
+    color: #fff;
+    text-shadow: 0 0 10px #fff;
+    animation: blink 1.5s infinite;
+    pointer-events: none;
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+
+.hidden {
+    display: none !important;
+}
